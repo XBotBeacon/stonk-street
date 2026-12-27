@@ -269,7 +269,7 @@ mid-session.
 
 ## Batch 6 — THE EVENTS (17 assets)
 
-Built for the event slate in `docs/HANDOFF_EVENTS.md`. Source scripts:
+Built for the event slate in `docs/notes/HANDOFF_EVENTS.md`. Source scripts:
 `pen.py`, `goldfish.py`, `sunglasses.py`, `flamingo.py`, `pool_party.py`
 (five assets), `chimp.py`, `marching_band.py` (five assets), `fbi_boat.py`,
 `cash_tape.py`.

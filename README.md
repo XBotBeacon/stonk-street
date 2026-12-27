@@ -23,7 +23,8 @@ Between days you spend the shared bank on shady items: market manipulation and i
   - inventory;
   - a dev panel.
 - **Tests:** a test suite under `src/server/Dev/Tests/`, and validation scripts in `tools/`.
-- **Running log:** `ISSUES.md` and `docs/` hold the playtest notes, fixes and handoffs.
+- **Design docs:** `docs/` (design system, outfits, minigolf design, monetization, analytics).
+- **Working notes:** `docs/notes/` holds the dated playtest notes, fixes, audits and handoffs, including `ISSUES.md`.
 
 Synced into Studio with Rojo. See `ROJO.md`.
 

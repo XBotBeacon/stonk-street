@@ -1,13 +1,13 @@
 # MONETIZATION PLAN — October 2026
 
 Research and a ranked plan. **Nothing in here is built and no game code was
-touched.** It extends `MONETIZATION_PROPOSAL.md` (2026-09-27) and
-`MONETIZATION_SETUP.md` (2026-10-02). Andrew picks; a later lane builds.
+touched.** It extends `docs/notes/MONETIZATION_PROPOSAL.md` (2026-09-27) and
+`docs/notes/MONETIZATION_SETUP.md` (2026-10-02). Andrew picks; a later lane builds.
 
 Rows marked **[HER CALL]** need her decision before anyone builds them.
 
 > **BUILD STATUS — M1, 2026-10-05** (written + lune-checked; Studio not run;
-> ISSUES "M1: things people buy"; owner setup in `MONETIZATION_SETUP.md` §6).
+> ISSUES "M1: things people buy"; owner setup in `docs/notes/MONETIZATION_SETUP.md` §6).
 > All new rows are `id = 0`.
 >
 > | item | status |

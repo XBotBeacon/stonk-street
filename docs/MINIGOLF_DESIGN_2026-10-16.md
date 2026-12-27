@@ -404,7 +404,7 @@ A SurfaceGui on `GLF_Board`'s face, built by the client like the hoop's streak b
   - **HOLE IN ONE: 15 s.**
   - **A round under par: 10 s.**
   - Per player it halves for every lucky grant inside 300 s (15, 8, 4, then nothing under `MIN_GRANT` 3).
-- **A badge later:** `HOLE_IN_ONE` (a slot with id 0 in the badge config; docs/BADGES_SETUP.md), awarded on the first hole in one.
+- **A badge later:** `HOLE_IN_ONE` (a slot with id 0 in the badge config; docs/notes/BADGES_SETUP.md), awarded on the first hole in one.
 - **Later sinks** (cosmetics only): ball skins in the DeskShop (gold ball, ticker ball, a stress ball). A PUTTING_GREEN owner's ball could carry their desk number. Not in this build.
 
 ### 5.6 Co-op

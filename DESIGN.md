@@ -434,11 +434,11 @@ StarterPlayerScripts/Client/  ← Rojo: src/client
 12. 🟡 Cosmetics + monetization — ✅ cosmetic catalogue, persistent Cash, `SaveService`, the FLEX money gun as a working item · ⬜ actual gamepass/dev-product IDs, ownership gating (everything is currently granted to everyone)
 
 **Remaining before this is shippable**, in priority order:
-- Publish the second place and fill in `Config.PLACES.GAME` — see `docs/PUBLISH_SECOND_PLACE.md`. Until then matchmaking runs single-place.
+- Publish the second place and fill in `Config.PLACES.GAME` — see `docs/notes/PUBLISH_SECOND_PLACE.md`. Until then matchmaking runs single-place.
 - Turn on *Enable Studio Access to API Services* so DataStores and MemoryStore work.
 - Sound. `docs/DESIGN_SYSTEM.md` §6 specifies it; none of it is built, including the elevator ding, which that document calls the most important sound in the game.
 - Custom meshes for the money gun, cigar and champagne (currently Part placeholders).
-- Let a jailed player watch the floor they are missing (see `ISSUES.md`).
+- Let a jailed player watch the floor they are missing (see `docs/notes/ISSUES.md`).
 
 ---
 

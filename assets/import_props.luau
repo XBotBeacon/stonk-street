@@ -158,7 +158,7 @@ local PROPS = {
 	-- Batch 17 (2026-10-16, asset 101159520751912, batch17.py): the worn
 	-- placeholders (suits, suspenders, lanyard, nameplate, THE ICE) and the
 	-- bell stand, the coffee mug, the balloon, the banana peel.
-	-- docs/BLENDER_BATCH_2026-10-16.md. "SUT_Zip" must out-match "SUT_" and
+	-- docs/notes/BLENDER_BATCH_2026-10-16.md. "SUT_Zip" must out-match "SUT_" and
 	-- "BLS_Bell" "BLS_" (the split takes the LONGEST matching key).
 	SUT_Zip = "SUT_ZipFront",  SUT_ = "SUT_SuitFront",
 	SPD_ = "SPD_Suspenders",   LAN_ = "LAN_Lanyard",
@@ -167,7 +167,7 @@ local PROPS = {
 	TCM_ = "TCM_Mug",          BLN_ = "BLN_Balloon",
 	PEL_ = "PEL_Peel",
 	-- Batch 18 (2026-10-16, asset 77801111414593, golf_course.py): THE BACK
-	-- NINE, the mini golf course. docs/MINIGOLF_MODELS_2026-10-16.md. Every
+	-- NINE, the mini golf course. docs/notes/MINIGOLF_MODELS_2026-10-16.md. Every
 	-- GLF_ key is longer than any shorter GLF_ key it could be mistaken for,
 	-- and the split takes the LONGEST matching key ("GLF_RailSlot" is the
 	-- chair rail, "GLF_RailStraight"/"GLF_RailCap"/"GLF_RailScrews" the rail).
@@ -184,7 +184,7 @@ local PROPS = {
 	GLF_HR = "GLF_ChairRail",  GLF_Rack = "GLF_ProShop",
 	GLF_Board = "GLF_Board",   GLF_Return = "GLF_BallReturn",
 	-- Batch 19 (2026-10-17, asset 130269878483064, batch19.py): the last
-	-- visible placeholders, docs/BLENDER_BATCH19_2026-10-17.md. The bundle
+	-- visible placeholders, docs/notes/BLENDER_BATCH19_2026-10-17.md. The bundle
 	-- also carries the right-handed GLF_Putter (PTR_, above), which replaces
 	-- the batch 18 one. "MBT_BandSq" must out-match "MBT_Band"; "CRS_T_" /
 	-- "CRS_B_" / "CRS_S_", "JET_P_" and "COV_R_" sit beside batch 16's
@@ -199,7 +199,7 @@ local PROPS = {
 	-- World batch (2026-10-21, asset 109012018410377, world21.py): the street
 	-- under the office windows (CityView.client builds it from
 	-- ReplicatedStorage.BS_CityKit, which CityKit.server copies from here)
-	-- and the bathroom gags (Services/BathroomGags). docs/WORLD_2026-10-21.md
+	-- and the bathroom gags (Services/BathroomGags). docs/notes/WORLD_2026-10-21.md
 	CTY_SDN_ = "CTY_Sedan",    CTY_CAB_ = "CTY_Cab",
 	CTY_VAN_ = "CTY_Van",      CTY_BUS_ = "CTY_Bus",
 	CTY_LMP_ = "CTY_Streetlight", CTY_TRE_ = "CTY_Tree",
@@ -210,7 +210,7 @@ local PROPS = {
 	BGG_TRM_ = "BGG_Terminal", BGG_SOP_ = "BGG_Soap",
 	-- PAPER TOSS (2026-10-22, asset 94333259308035, papertoss22.py): the
 	-- wastebasket, the crumpled memo and the memo stack (Services/PaperToss;
-	-- each has a Parts fallback). docs/PAPER_TOSS_2026-10-22.md
+	-- each has a Parts fallback). docs/notes/PAPER_TOSS_2026-10-22.md
 	PTB_ = "PTB_Bin",          PTP_ = "PTP_Ball",
 	PTM_ = "PTM_Memos",
 }
@@ -238,7 +238,7 @@ local PIVOTS = {
 	BLS_Stand = "BLS_Plinth", BLS_Bell = "BLS_BellPin", TCM_Mug = "TCM_Body",
 	BLN_Balloon = "BLN_Body", PEL_Peel = "PEL_Hub",
 	-- Batch 18 (golf): each pivot is the model's authoring origin
-	-- (docs/MINIGOLF_MODELS_2026-10-16.md §1). "<part>@bottom" / "<part>@top"
+	-- (docs/notes/MINIGOLF_MODELS_2026-10-16.md §1). "<part>@bottom" / "<part>@top"
 	-- = that part's bottom / top centre; a Vector3 = an offset from the
 	-- default bottom-centre of the whole model.
 	GLF_Windmill = "GLF_WM_Base@bottom", GLF_Putter = "PTR_Hand", GLF_Ball = "GLF_BallBody",

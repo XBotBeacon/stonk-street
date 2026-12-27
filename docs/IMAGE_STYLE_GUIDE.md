@@ -1,6 +1,6 @@
 # STONK STREET — Image Style Guide
 
-**Written 2026-10-06. Supersedes `docs/ICON_BRIEF.md`.** That brief listed 38
+**Written 2026-10-06. Supersedes `docs/notes/ICON_BRIEF.md`.** That brief listed 38
 icons in a flat-vector style. The game has grown to 100+ images since (stunts,
 the Robux suits, five new Robux rows, 13 badges, 7 ranks, the lanyard, the
 store page). This file replaces it.
@@ -11,9 +11,9 @@ per image. Part 4 is the checklist.
 
 Sources: `src/shared/Config.luau` and `ConfigLate.luau` (every id below is a
 real Config id), `docs/DESIGN_SYSTEM.md`, the owner's taste rules in
-`docs/OCT3_BUILD_PLAN.md`, `reference/frames/` (ignore the caption overlays),
-`docs/NAMING_AND_THUMBNAILS.md`, `docs/STORE_PAGE.md`, `docs/BADGES_SETUP.md`,
-`docs/MONETIZATION_SETUP.md`.
+`docs/notes/OCT3_BUILD_PLAN.md`, `reference/frames/` (ignore the caption overlays),
+`docs/notes/NAMING_AND_THUMBNAILS.md`, `docs/notes/STORE_PAGE.md`, `docs/notes/BADGES_SETUP.md`,
+`docs/notes/MONETIZATION_SETUP.md`.
 
 ---
 
@@ -962,7 +962,7 @@ Negative: `[NEG]`, clothes, numbers, writing on the tags
 
 Every badge is uploaded as `BADGE_<key>.png`: art + `FRAME_BADGE`, opaque
 navy, subject inside the central 360 px circle. The ideas from
-`docs/BADGES_SETUP.md` are kept where they had no text; the ones that relied
+`docs/notes/BADGES_SETUP.md` are kept where they had no text; the ones that relied
 on text ("GOOD LUCK", "x100", "GG", "VICE PRESIDENT") are redrawn so the
 object says it.
 
