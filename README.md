@@ -30,7 +30,7 @@ Synced into Studio with Rojo. See `ROJO.md`.
 
 ## Where the idea came from
 
-BrokeStreet started from a short gameplay video of another trading-office game. I used still frames from it as a visual target for the office, the trading terminal, the phone feed and the TV news screen. Those frames aren't included here; `reference/FRAMES.md` describes what each one showed.
+BrokeStreet was inspired by a short gameplay video of another trading-office game. I liked the idea and made my own game with my own twist on it. Early on I used still frames from that video as a visual reference for the office and its screens; they aren't included here, and `reference/FRAMES.md` describes what each one showed.
 
 What I built on top of that idea:
 - the co-op quota structure and the shared bank;
