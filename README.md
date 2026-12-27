@@ -28,6 +28,17 @@ Between days you spend the shared bank on shady items: market manipulation and i
 
 Synced into Studio with Rojo. See `ROJO.md`.
 
+## Where the idea came from
+
+BrokeStreet started from a short gameplay video of another trading-office game. I used still frames from it as a visual target for the office, the trading terminal, the phone feed and the TV news screen. Those frames aren't included here; `reference/FRAMES.md` describes what each one showed.
+
+What I built on top of that idea:
+- the co-op quota structure and the shared bank;
+- the Heat and police system;
+- the market simulation and random events;
+- the mini-games, NPCs, pranks, the shop and saving;
+- the test suite.
+
 ## About the names in the notes
 
 I designed, directed and playtested BrokeStreet and built it with AI coding assistants. The AI account I used is registered under a family member's name, so the assistants called "the owner" by that name, and "she", in the notes they wrote. Before publishing, I replaced the name with mine. Where an older note says "she" about the owner, it means me. Other uses of "she" refer to in-game characters such as Vera.
