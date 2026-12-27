@@ -1,4 +1,4 @@
-# BrokeStreet
+# Stonk Street
 
 A 4-player co-op Roblox game. You and your friends are hopeless traders sharing **one bank account**, racing a quota that rises every day before the firm collapses.
 
@@ -30,7 +30,7 @@ Synced into Studio with Rojo. See `ROJO.md`.
 
 ## Where the idea came from
 
-BrokeStreet was inspired by a short gameplay video of another trading-office game. I liked the idea and made my own game with my own twist on it. Early on I used still frames from that video as a visual reference for the office and its screens; they aren't included here, and `reference/FRAMES.md` describes what each one showed.
+Stonk Street was inspired by a short gameplay video of another trading-office game, Broke Street. I liked the idea and made my own game with my own twist on it. Early on I used still frames from that video as a visual reference for the office and its screens; they aren't included here, and `reference/FRAMES.md` describes what each one showed.
 
 What I built on top of that idea:
 - the co-op quota structure and the shared bank;
@@ -39,6 +39,8 @@ What I built on top of that idea:
 - the mini-games, NPCs, pranks, the shop and saving;
 - the test suite.
 
+The code and older notes still use "BrokeStreet" as a working name (in folder and module names such as `BrokeStreet_Map`); the published game is Stonk Street.
+
 ## About the names in the notes
 
-I designed, directed and playtested BrokeStreet and built it with AI coding assistants. The AI account I used is registered under a family member's name, so the assistants called "the owner" by that name, and "she", in the notes they wrote. Before publishing, I replaced the name with mine. Where an older note says "she" about the owner, it means me. Other uses of "she" refer to in-game characters such as Vera.
+I designed, directed and playtested Stonk Street and built it with AI coding assistants. The AI account I used is registered under a family member's name, so the assistants called "the owner" by that name, and "she", in the notes they wrote. Before publishing, I replaced the name with mine. Where an older note says "she" about the owner, it means me. Other uses of "she" refer to in-game characters such as Vera.
